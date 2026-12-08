@@ -1,0 +1,1 @@
+(function(e){e(`.item-quantity`).on(`change`,function(t){e.ajax({url:`/cart/`+e(this).data(`id`),method:`PUT`,data:{quantity:e(this).val(),_token:csrf_token}})})})(jQuery),(function(e){e(`.remove-item`).on(`click`,function(t){let n=e(this).data(`id`);e.ajax({url:`/cart/`+n,method:`delete`,data:{_token:csrf_token},success:t=>{e(`#${n}`).remove()}})})})(jQuery);

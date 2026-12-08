@@ -1,0 +1,17 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-DWVk0egM.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js2/cart.js": {
+    "file": "assets/cart-SHxaD6SZ.js",
+    "name": "cart",
+    "src": "resources/js2/cart.js",
+    "isEntry": true
+  }
+}
